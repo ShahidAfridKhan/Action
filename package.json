@@ -1,0 +1,16 @@
+{
+  "name": "student-feedback-portal",
+  "version": "1.0.0",
+  "description": "Student Feedback Portal - Mini Project",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "keywords": ["student", "feedback", "portal"],
+  "author": "Shahid Afrid Khan",
+  "license": "MIT"
+}
